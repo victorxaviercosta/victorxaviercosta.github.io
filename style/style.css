@@ -8,6 +8,7 @@
     --sidebar_padding: 2rem;
     --sidebar_color: rgba(255, 255, 255, 0.75);
     --portrait_color: rgba(255, 255, 255, 0.75);
+    --cp_ui_blue: #0280cd;
 }
 
 * {
